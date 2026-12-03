@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" class="no-js" data-page="architecture">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="robots" content="noindex">
+<title>Architecture · GAI-MUA Math</title>
+<meta name="description" content="How GAI-MUA Math decides — three rings, nine layers, Topos-MoE, the rising-sea loop and the meta-layer.">
+<link rel="alternate" hreflang="zh-Hans" href="/zh/gai-mua/architecture/">
+<link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
+<script type="module" src="/gai-mua/static/js/site-5JLJKF5D.js"></script>
+</head>
+<body class="p-page">
+<a class="skip t-caps" href="#main">Skip to content</a>
+<canvas class="stage" aria-hidden="true" data-word="architecture" data-wordmark="/gai-mua/static/img/wordmark-architecture.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<p class="sample-banner t-caps">Sample for review — not published</p><header class="bar">
+  <a class="mark t-mark" href="/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+  <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="Menu" data-close="Close">Menu</button>
+  <nav id="site-nav" aria-label="Site">
+<a class="t-nav" href="/gai-mua/">Overview</a>
+<a class="t-nav" href="/gai-mua/architecture/" aria-current="page">Architecture</a>
+<a class="t-nav" href="/gai-mua/replay/">Replay</a>
+<a class="t-nav" href="/gai-mua/open/">Open</a>
+<a class="t-nav" href="https://grothendiecklab.com/">Grothendieck Lab</a>
+  </nav>
+  <a class="lang t-nav" href="/zh/gai-mua/architecture/" hreflang="zh-Hans" lang="zh-Hans" title="This page in Chinese" aria-label="中文"><span class="w">中文</span><span class="s" aria-hidden="true">中</span></a>
+</header>
+<main id="main">
+  <header class="page-head wrap">
+    <p class="kicker t-kicker">How the engine decides</p>
+    <h1 class="name t-display" aria-label="Architecture"><span class="l" aria-hidden="true">A</span><span class="l" aria-hidden="true">R</span><span class="l" aria-hidden="true">C</span><span class="l" aria-hidden="true">H</span><span class="l" aria-hidden="true">I</span><span class="l" aria-hidden="true">T</span><span class="l" aria-hidden="true">E</span><span class="l" aria-hidden="true">C</span><span class="l" aria-hidden="true">T</span><span class="l" aria-hidden="true">U</span><span class="l" aria-hidden="true">R</span><span class="l" aria-hidden="true">E</span></h1>
+    <p class="lede t-lede">The engine is arranged by what each part is permitted to do. One small part decides; every other part proposes, and every proposal is checked.</p>
+    <p class="src t-caps">GAI-MUA, The Engineering Specification v1.0.0</p>
+  </header>
+
+  <section class="chapter wrap tight" id="rings" aria-labelledby="rings-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="rings-l"><span class="no">01</span><span class="lt">Three rings</span></p>
+    </header>
+    <ol class="grid3 gm-rings rv">
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">01</span>Trusted</p><h3 class="t-work-m">Decides and signs</h3><p class="t-small">The proof kernel, which judges mathematical truth, and the governance kernel, which owns the status codes, the capabilities and signatures, the content-addressed ledger and replay. It is small, specified completely, and proposes nothing.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">02</span>Certified</p><h3 class="t-work-m">Produces results with certificates</h3><p class="t-small">The exact finite checkers: sites, sheaves, Čech complexes and descent; finite étale algebras; bounded complexes; certified numerics. Every output carries evidence that an independent checker or the kernel can replay, and the ring cannot promote its own results.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">03</span>Proposing</p><h3 class="t-work-m">Untrusted by construction</h3><p class="t-small">World authorship, conjectures, counterexample search, lemma invention, the language forge and the model experts. Its outputs are candidates; it holds no signing capability and cannot write a status.</p></li>
+    </ol>
+    <p class="src t-caps rv">Specification §1.3</p>
+  </section>
+
+  <section class="chapter wrap tight" id="layers" aria-labelledby="layers-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="layers-l"><span class="no">02</span><span class="lt">Nine layers</span></p>
+      <p class="lead t-lede gm-line">The reasoning kernel is one kernel, and its layers are the units from which every engine reasons. A world presents its evidence as a site; the kernel places a sheaf of local information over it and computes what glues.</p>
+    </header>
+    <div class="glass gm-table rv"><table>
+      <thead><tr><th class="t-caps">Layer</th><th class="t-caps">Unit</th><th class="t-caps num">Chapter</th></tr></thead>
+      <tbody>
+<tr><th class="t-role">L0</th><td class="t-body gm-left">The context site</td><td class="num">29</td></tr>
+<tr><th class="t-role">L1</th><td class="t-body gm-left">Sheaf embedding</td><td class="num">30</td></tr>
+<tr><th class="t-role">L2</th><td class="t-body gm-left">Descent attention</td><td class="num">30</td></tr>
+<tr><th class="t-role">L3</th><td class="t-body gm-left">Nucleus activation</td><td class="num">31</td></tr>
+<tr><th class="t-role">L4</th><td class="t-body gm-left">The descent solver</td><td class="num">31</td></tr>
+<tr><th class="t-role">L5</th><td class="t-body gm-left">The obstruction head</td><td class="num">32</td></tr>
+<tr><th class="t-role">L6</th><td class="t-body gm-left">The internal-logic head</td><td class="num">33</td></tr>
+<tr><th class="t-role">L7</th><td class="t-body gm-left">Holonomy</td><td class="num">34</td></tr>
+<tr><th class="t-role">L8</th><td class="t-body gm-left">Change of base</td><td class="num">34</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src t-caps rv">Specification §38.10, Chapters 29–34</p>
+  </section>
+
+  <section class="chapter wrap tight" id="moe" aria-labelledby="moe-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="moe-l"><span class="no">03</span><span class="lt">Topos-MoE in the kernel</span></p>
+    </header>
+    <div class="arch gm-arch rv">
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.png" width="720" height="720" alt="Topos-MoE as seven cells of glass: the coverage condition at the centre; round it the three routed experts with their competence regions, and the three declared but not routed"></figure>
+      <dl class="layers gm-defs">
+<div><dt class="k t-caps">Routing site</dt><dd class="t-body">The finite poset of goal classes, ordered by difficulty: 0, a goal a closer finishes; 1, a goal of a sketch, solved on its own tactic state; 2, a whole statement.</dd></div>
+<div><dt class="k t-caps">Competence region</dt><dd class="t-body">A down-closed set of classes: a subterminal object of the presheaf topos. The kernel admits it, and the expert as its open sub-topos, before the expert is routed.</dd></div>
+<div><dt class="k t-caps">Admission</dt><dd class="t-body">A family is admitted only when the union of its regions contains every class of the sieve. The decision is the coverage condition alone; no score enters it.</dd></div>
+<div><dt class="k t-caps">Gluing</dt><dd class="t-body">The solutions are glued into the sketch, and the glued proof stands only when the kernel checks the assembled proof. Agreement among experts counts for nothing.</dd></div>
+<div><dt class="k t-caps">Records</dt><dd class="t-body">Every run leaves a RoutedFamily and an ExpertGluingRecord, both judged by the kernel, and every solved goal names the expert that solved it.</dd></div>
+      </dl>
+    </div>
+    <p class="src t-caps rv">Specification §35.10, GM-MAT-001 to GM-MAT-004</p>
+  </section>
+
+  <section class="chapter wrap tight" id="rsl" aria-labelledby="rsl-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="rsl-l"><span class="no">04</span><span class="lt">The rising-sea loop</span></p>
+      <p class="lead t-lede gm-line">Grothendieck&#39;s image of the rising sea, made an operation that can be checked: every cycle begins from an explicit obstruction, and an obstruction is closed only when its route, run again after an admission, succeeds.</p>
+    </header>
+    <ol class="gm-loop rv">
+<li class="glass"><p class="k t-caps"><span class="gm-n">01</span>Obstruction</p><p class="t-small">Discover what blocks a proof, in a normal form: the world, the block, what is missing.</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">02</span>Conjecture</p><p class="t-small">Propose the statement whose proof would remove it.</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">03</span>Proof</p><p class="t-small">Reason and prove in Lean; the kernel judges.</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">04</span>Structure</p><p class="t-small">Where no route closes, discover new mathematical structure on the raw data of the obstruction.</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">05</span>Language</p><p class="t-small">Abstract that structure into a primitive of a new language, from two instances at least.</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">06</span>World</p><p class="t-small">Build the worlds in which the new language lives, each admitted by the kernel.</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">07</span>Event</p><p class="t-small">Record the Aha and rising-sea events: the obstructions that an admission removed.</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">08</span>Verification</p><p class="t-small">Verify in Lean, and begin again from what remains.</p></li>
+    </ol>
+    <p class="src t-caps rv">Specification Chapters 73–74, §74.7</p>
+  </section>
+
+  <section class="chapter wrap tight" id="meta" aria-labelledby="meta-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="meta-l"><span class="no">05</span><span class="lt">The meta-layer</span></p>
+    </header>
+    <ol class="grid3 gm-rings rv">
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M1</span></p><h3 class="t-work-m">Reflection</h3><p class="t-small">The engine reads its own failures from its recorded calls, groups their messages into templates, finds what separates failure from success, and returns typed meta-obstacles with repair hypotheses. A hypothesis stays a candidate until an intervention confirms it.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M2</span></p><h3 class="t-work-m">Latent ranking</h3><p class="t-small">A value model over research states ranks the next moves. It orders; it never decides.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M3</span></p><h3 class="t-work-m">Generated code</h3><p class="t-small">Repairs written as code are confined to an atom language — one function, admitted imports only, no dynamic evaluation, no reflection — and are refused before loading when they leave it.</p></li>
+    </ol>
+    <p class="src t-caps rv">Specification §80.6, GM-MAT-007 and GM-MAT-008</p>
+  </section>
+
+  <section class="chapter wrap tight" id="evaluation" aria-labelledby="ev-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="ev-l"><span class="no">06</span><span class="lt">Evaluation</span></p>
+      <p class="lead t-lede gm-line">The release records its results once, on the frozen code. The task comes from the engine&#39;s research frontier: six theorems of its own library, each hidden from the engine together with everything after it, and proved again under the kernel&#39;s check, with the proof cache off.</p>
+    </header>
+    <div class="glass gm-table rv"><table>
+      <thead><tr><th class="t-caps">Configuration</th><th class="gm-t"><code lang="en">wall_<wbr>m1p2</code></th><th class="gm-t"><code lang="en">bit_<wbr>by_<wbr>hasse</code></th><th class="gm-t"><code lang="en">bit_<wbr>nonvacuous</code></th><th class="gm-t"><code lang="en">leg_<wbr>neg_<wbr>one</code></th><th class="gm-t"><code lang="en">ogus_<wbr>hasse</code></th><th class="gm-t"><code lang="en">binary_<wbr>nonvacuous</code></th><th class="t-caps num">Proved</th><th class="t-caps num">Seconds</th><th class="t-caps num">Kernel calls</th></tr></thead>
+      <tbody>
+<tr><th class="t-role">E0</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="num">1<span class="of">/6</span></td><td class="num">555</td><td class="num">456</td></tr>
+<tr><th class="t-role">E0+E3</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="G-proof v4 + subgoal search"><span class="gm-dot"></span></td><td class="num">2<span class="of">/6</span></td><td class="num">518</td><td class="num">456</td></tr>
+<tr><th class="t-role">E0+E2</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="G-proof direct 1"><span class="gm-dot"></span></td><td class="num">2<span class="of">/6</span></td><td class="num">4,562</td><td class="num">2,514</td></tr>
+<tr><th class="t-role">E0+E3+E2</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="G-proof direct 0"><span class="gm-dot"></span></td><td class="num">2<span class="of">/6</span></td><td class="num">3,505</td><td class="num">2,386</td></tr>
+      <tr class="gm-arch-row"><th class="t-role">archived run</th><td class="gm-o">–</td><td class="gm-o">–</td><td class="gm-o ok"><span class="gm-dot"></span></td><td class="gm-o ok"><span class="gm-dot"></span></td><td class="gm-o">–</td><td class="gm-o ok"><span class="gm-dot"></span></td><td class="num">3<span class="of">/6</span></td><td class="num">4,346</td><td class="num">–</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="gm-notes rv">
+<li class="t-small">The closers alone prove one theorem, and each model expert adds a second. The archived run of the same task proved a third, in its second round; the record keeps that difference rather than hiding it.</li>
+<li class="t-small">A rerun of the preregistered cycle on the frozen code agreed with the archive on every stage the archive records.</li>
+    </ul>
+    <p class="src t-caps rv">Specification §99.6 · work/release/RESULTS-v1.0.0.json</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+  </div>
+</footer>
+</body>
+</html>

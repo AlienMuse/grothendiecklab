@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hans" class="no-js" data-page="architecture">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="robots" content="noindex">
+<title>架构 · GAI-MUA Math</title>
+<meta name="description" content="GAI-MUA Math 如何作出判定——三环、九个层级、Topos-MoE、升海循环与元层。">
+<link rel="alternate" hreflang="en" href="/gai-mua/architecture/">
+<link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
+<script type="module" src="/gai-mua/static/js/site-5JLJKF5D.js"></script>
+</head>
+<body class="p-page">
+<a class="skip t-caps" href="#main">跳到正文</a>
+<canvas class="stage" aria-hidden="true" data-word="architecture" data-wordmark="/gai-mua/static/img/wordmark-architecture.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<p class="sample-banner t-caps">审阅样张——尚未发布</p><header class="bar">
+  <a class="mark t-mark" href="/zh/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+  <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="菜单" data-close="关闭">菜单</button>
+  <nav id="site-nav" aria-label="主导航">
+<a class="t-nav" href="/zh/gai-mua/">概览</a>
+<a class="t-nav" href="/zh/gai-mua/architecture/" aria-current="page">架构</a>
+<a class="t-nav" href="/zh/gai-mua/replay/">回放</a>
+<a class="t-nav" href="/zh/gai-mua/open/">开放</a>
+<a class="t-nav" href="https://grothendiecklab.com/zh/">Grothendieck Lab</a>
+  </nav>
+  <a class="lang t-nav" href="/gai-mua/architecture/" hreflang="en" lang="en" title="本页的英文版" aria-label="English"><span class="w">English</span><span class="s" aria-hidden="true">EN</span></a>
+</header>
+<main id="main">
+  <header class="page-head wrap">
+    <p class="kicker t-kicker">引擎如何判定</p>
+    <h1 class="name t-display" aria-label="Architecture"><span class="l" aria-hidden="true">A</span><span class="l" aria-hidden="true">R</span><span class="l" aria-hidden="true">C</span><span class="l" aria-hidden="true">H</span><span class="l" aria-hidden="true">I</span><span class="l" aria-hidden="true">T</span><span class="l" aria-hidden="true">E</span><span class="l" aria-hidden="true">C</span><span class="l" aria-hidden="true">T</span><span class="l" aria-hidden="true">U</span><span class="l" aria-hidden="true">R</span><span class="l" aria-hidden="true">E</span></h1>
+    <p class="lede t-lede">引擎按各部分被允许做的事来组织：只有一个很小的部分负责判定，其余部分都只提出候选，而每一个候选都要经过检查。</p>
+    <p class="src t-caps">GAI-MUA, The Engineering Specification v1.0.0</p>
+  </header>
+
+  <section class="chapter wrap tight" id="rings" aria-labelledby="rings-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="rings-l"><span class="no">01</span><span class="lt">三环</span></p>
+    </header>
+    <ol class="grid3 gm-rings rv">
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">01</span>可信环</p><h3 class="t-work-m">判定与签名</h3><p class="t-small">证明内核判定数学真值；治理内核掌管状态码、能力与签名、内容寻址账本与重放。它规模很小、规格完整，自身不提出任何候选。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">02</span>认证环</p><h3 class="t-work-m">产出附证书的结果</h3><p class="t-small">精确的有限检查器：景、层、Čech 复形与下降；有限平展代数；有界复形；认证数值计算。每个输出都附有独立检查器或内核能够重放的证据，本环也不能自行提升自身结果的状态。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">03</span>提议环</p><h3 class="t-work-m">设计上即不可信</h3><p class="t-small">世界构造、猜想、反例搜索、引理发明、语言锻造与模型专家。它的输出都只是候选；它不持有签名能力，也不能写入状态。</p></li>
+    </ol>
+    <p class="src t-caps rv">规格 §1.3</p>
+  </section>
+
+  <section class="chapter wrap tight" id="layers" aria-labelledby="layers-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="layers-l"><span class="no">02</span><span class="lt">九个层级</span></p>
+      <p class="lead t-lede gm-line">推理内核只有一个，它的各个层级是所有引擎进行推理的基本单元。世界把证据呈现为一个景；内核在景上放置由局部信息构成的层，并计算哪些能够粘合。</p>
+    </header>
+    <div class="glass gm-table rv"><table>
+      <thead><tr><th class="t-caps">层级</th><th class="t-caps">单元</th><th class="t-caps num">章</th></tr></thead>
+      <tbody>
+<tr><th class="t-role">L0</th><td class="t-body gm-left">语境景</td><td class="num">29</td></tr>
+<tr><th class="t-role">L1</th><td class="t-body gm-left">层嵌入</td><td class="num">30</td></tr>
+<tr><th class="t-role">L2</th><td class="t-body gm-left">下降注意力</td><td class="num">30</td></tr>
+<tr><th class="t-role">L3</th><td class="t-body gm-left">核（nucleus）激活</td><td class="num">31</td></tr>
+<tr><th class="t-role">L4</th><td class="t-body gm-left">下降求解器</td><td class="num">31</td></tr>
+<tr><th class="t-role">L5</th><td class="t-body gm-left">障碍头</td><td class="num">32</td></tr>
+<tr><th class="t-role">L6</th><td class="t-body gm-left">内部逻辑头</td><td class="num">33</td></tr>
+<tr><th class="t-role">L7</th><td class="t-body gm-left">和乐</td><td class="num">34</td></tr>
+<tr><th class="t-role">L8</th><td class="t-body gm-left">基变换</td><td class="num">34</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src t-caps rv">规格 §38.10，第 29–34 章</p>
+  </section>
+
+  <section class="chapter wrap tight" id="moe" aria-labelledby="moe-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="moe-l"><span class="no">03</span><span class="lt">内核中的 Topos-MoE</span></p>
+    </header>
+    <div class="arch gm-arch rv">
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.png" width="720" height="720" alt="Topos-MoE 的七格玻璃蜂巢：中心是覆盖条件；环绕它的是三位已路由的专家及其能力区域，以及三位已声明、未路由的专家"></figure>
+      <dl class="layers gm-defs">
+<div><dt class="k t-caps">路由景</dt><dd class="t-body">目标类别构成的有限偏序集，按难度排序：0 为闭合策略能完成的目标；1 为证明草图中的目标，在其自身的策略状态上求解；2 为整个命题。</dd></div>
+<div><dt class="k t-caps">能力区域</dt><dd class="t-body">类别的一个下闭集，即预层拓扑斯的一个子终对象。内核先准入该区域，并把专家实现为它的开子拓扑斯，之后才路由该专家。</dd></div>
+<div><dt class="k t-caps">准入</dt><dd class="t-body">只有当一组专家区域的并包含筛中的全部类别时，这一组才被准入。判定只看覆盖条件，任何评分都不参与。</dd></div>
+<div><dt class="k t-caps">粘合</dt><dd class="t-body">各目标的解被粘合进草图；只有内核检查通过组装后的完整证明，它才成立。专家之间意见一致并不算数。</dd></div>
+<div><dt class="k t-caps">记录</dt><dd class="t-body">每次运行都留下 RoutedFamily 与 ExpertGluingRecord，二者都由内核判定；每个已解决的目标都注明解决它的专家。</dd></div>
+      </dl>
+    </div>
+    <p class="src t-caps rv">规格 §35.10，GM-MAT-001 至 GM-MAT-004</p>
+  </section>
+
+  <section class="chapter wrap tight" id="rsl" aria-labelledby="rsl-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="rsl-l"><span class="no">04</span><span class="lt">升海循环</span></p>
+      <p class="lead t-lede gm-line">把 Grothendieck 的“升海”意象变成可以检查的操作：每一轮循环都从一个明确的障碍开始；只有在一次准入之后重新运行其路线并获得成功，这个障碍才算消除。</p>
+    </header>
+    <ol class="gm-loop rv">
+<li class="glass"><p class="k t-caps"><span class="gm-n">01</span>障碍</p><p class="t-small">找出阻挡证明的东西，并写成范式：所在世界、所在区块、缺少什么。</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">02</span>猜想</p><p class="t-small">提出一个命题——证出它，就能消除这个障碍。</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">03</span>证明</p><p class="t-small">在 Lean 中推理与证明，由内核判定。</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">04</span>结构</p><p class="t-small">在没有路线能够闭合之处，从障碍的原始数据中发现新的数学结构。</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">05</span>语言</p><p class="t-small">把这一结构抽象为新语言的一个原语，至少取自两个实例。</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">06</span>世界</p><p class="t-small">构造新语言所在的世界，每一个都须经内核准入。</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">07</span>事件</p><p class="t-small">记录 Aha 事件与升海事件：一次准入所消除的障碍。</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-n">08</span>验证</p><p class="t-small">在 Lean 中验证，再从剩余的障碍重新开始。</p></li>
+    </ol>
+    <p class="src t-caps rv">规格第 73–74 章，§74.7</p>
+  </section>
+
+  <section class="chapter wrap tight" id="meta" aria-labelledby="meta-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="meta-l"><span class="no">05</span><span class="lt">元层</span></p>
+    </header>
+    <ol class="grid3 gm-rings rv">
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M1</span></p><h3 class="t-work-m">反思</h3><p class="t-small">引擎从记录下的调用中读取自身的失败，把报错归并为模板，找出区分失败与成功的因素，返回附有修复假设的类型化元障碍。一条假设在被干预实验证实之前，始终只是候选。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M2</span></p><h3 class="t-work-m">隐空间排序</h3><p class="t-small">定义在研究状态上的价值模型为下一步的动作排序。它只排序，从不判定。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M3</span></p><h3 class="t-work-m">生成代码</h3><p class="t-small">以代码形式写成的修复被限定在原子语言之内——只含一个函数、只导入已准入的模块、不做动态求值、不用反射；一旦越出这一语言，在加载之前即被拒绝。</p></li>
+    </ol>
+    <p class="src t-caps rv">规格 §80.6，GM-MAT-007 与 GM-MAT-008</p>
+  </section>
+
+  <section class="chapter wrap tight" id="evaluation" aria-labelledby="ev-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="ev-l"><span class="no">06</span><span class="lt">评测</span></p>
+      <p class="lead t-lede gm-line">发布版的结果在封版代码上只计算一次。任务取自引擎的研究前沿：引擎自身库中的六条定理，每一条都连同其后的全部内容对引擎隐藏，再在内核的检查下重新证明，证明缓存关闭。</p>
+    </header>
+    <div class="glass gm-table rv"><table>
+      <thead><tr><th class="t-caps">配置</th><th class="gm-t"><code lang="en">wall_<wbr>m1p2</code></th><th class="gm-t"><code lang="en">bit_<wbr>by_<wbr>hasse</code></th><th class="gm-t"><code lang="en">bit_<wbr>nonvacuous</code></th><th class="gm-t"><code lang="en">leg_<wbr>neg_<wbr>one</code></th><th class="gm-t"><code lang="en">ogus_<wbr>hasse</code></th><th class="gm-t"><code lang="en">binary_<wbr>nonvacuous</code></th><th class="t-caps num">证出</th><th class="t-caps num">秒</th><th class="t-caps num">内核调用</th></tr></thead>
+      <tbody>
+<tr><th class="t-role">E0</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="num">1<span class="of">/6</span></td><td class="num">555</td><td class="num">456</td></tr>
+<tr><th class="t-role">E0+E3</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="G-proof v4 + subgoal search"><span class="gm-dot"></span></td><td class="num">2<span class="of">/6</span></td><td class="num">518</td><td class="num">456</td></tr>
+<tr><th class="t-role">E0+E2</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="G-proof direct 1"><span class="gm-dot"></span></td><td class="num">2<span class="of">/6</span></td><td class="num">4,562</td><td class="num">2,514</td></tr>
+<tr><th class="t-role">E0+E3+E2</th>
+<td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="closer:decide"><span class="gm-dot"></span></td><td class="gm-o" title="">–</td><td class="gm-o" title="">–</td><td class="gm-o ok" title="G-proof direct 0"><span class="gm-dot"></span></td><td class="num">2<span class="of">/6</span></td><td class="num">3,505</td><td class="num">2,386</td></tr>
+      <tr class="gm-arch-row"><th class="t-role">存档运行</th><td class="gm-o">–</td><td class="gm-o">–</td><td class="gm-o ok"><span class="gm-dot"></span></td><td class="gm-o ok"><span class="gm-dot"></span></td><td class="gm-o">–</td><td class="gm-o ok"><span class="gm-dot"></span></td><td class="num">3<span class="of">/6</span></td><td class="num">4,346</td><td class="num">–</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="gm-notes rv">
+<li class="t-small">只用闭合策略时证出一条定理；加入任一模型专家，再多证出一条。同一任务的存档运行证出了第三条（在第二轮）；记录如实保留这一差别，不加掩饰。</li>
+<li class="t-small">在封版代码上重跑预注册的周期：存档所记录的每一个阶段，结论都与存档一致。</li>
+    </ul>
+    <p class="src t-caps rv">规格 §99.6 · work/release/RESULTS-v1.0.0.json</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-Hans" class="no-js" data-page="gaimua">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="robots" content="noindex">
+<title>GAI-MUA Math 1.0（Topos-MoE）· Grothendieck Lab</title>
+<meta name="description" content="验证优先的递归数学发现引擎。专家按覆盖条件路由，每一个证明都经 Lean 内核检查。">
+<link rel="alternate" hreflang="en" href="/gai-mua/">
+<link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
+<script type="module" src="/gai-mua/static/js/site-5JLJKF5D.js"></script>
+</head>
+<body class="p-page">
+<a class="skip t-caps" href="#main">跳到正文</a>
+<canvas class="stage" aria-hidden="true" data-word="gaimua" data-wordmark="/gai-mua/static/img/wordmark-gaimua.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<p class="sample-banner t-caps">审阅样张——尚未发布</p><header class="bar">
+  <a class="mark t-mark" href="/zh/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+  <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="菜单" data-close="关闭">菜单</button>
+  <nav id="site-nav" aria-label="主导航">
+<a class="t-nav" href="/zh/gai-mua/" aria-current="page">概览</a>
+<a class="t-nav" href="/zh/gai-mua/architecture/">架构</a>
+<a class="t-nav" href="/zh/gai-mua/replay/">回放</a>
+<a class="t-nav" href="/zh/gai-mua/open/">开放</a>
+<a class="t-nav" href="https://grothendiecklab.com/zh/">Grothendieck Lab</a>
+  </nav>
+  <a class="lang t-nav" href="/gai-mua/" hreflang="en" lang="en" title="本页的英文版" aria-label="English"><span class="w">English</span><span class="s" aria-hidden="true">EN</span></a>
+</header>
+<main id="main">
+  <header class="page-head wrap">
+    <p class="kicker t-kicker">GAI-MUA Math 1.0 · Topos-MoE</p>
+    <h1 class="name t-display" aria-label="GAI-MUA"><span class="l" aria-hidden="true">G</span><span class="l" aria-hidden="true">A</span><span class="l" aria-hidden="true">I</span><span class="l" aria-hidden="true">-</span><span class="l" aria-hidden="true">M</span><span class="l" aria-hidden="true">U</span><span class="l" aria-hidden="true">A</span></h1>
+    <p class="lede t-lede">验证优先的递归数学发现引擎。专家按覆盖条件路由，它给出的每一个证明都已经过 Lean 内核的检查。</p>
+    <p class="src t-caps">Grothendieck Lab · WiseMotif.ai</p>
+    <dl class="stats s4 gm-stats">
+      <div><dt class="t-caps">工程规格</dt><dd class="t-figure">1,724<span class="of"> 页</span></dd></div>
+      <div><dt class="t-caps">已实现的规范条款</dt><dd class="t-figure">1,372<span class="of"> / 1,716</span></dd></div>
+      <div><dt class="t-caps">通过的测试</dt><dd class="t-figure">1,642</dd></div>
+      <div><dt class="t-caps">Lean 内核</dt><dd class="t-figure">v4.36.0<span class="of"> rc2</span></dd></div>
+    </dl>
+  </header>
+
+  <section class="chapter wrap tight" id="engine" aria-labelledby="engine-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="engine-l"><span class="no">01</span><span class="lt">引擎</span></p>
+    </header>
+    <div class="arch gm-arch rv">
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-engine.png" width="720" height="720" alt="引擎的七格玻璃蜂巢：中心是 Lean 内核；环绕它的是拓扑斯原生内核、Topos-MoE、升海循环、元层、数学世界系统与接口"></figure>
+      <ol class="layers">
+<li><p class="k t-caps">R0 · 唯一的裁判</p><p class="t-body">Lean 内核是唯一的裁判。一个证明只有经内核重放、且所用公理不超出 propext、Classical.choice 与 Quot.sound，才会被接受；引擎的其他任何部分都无权接受证明。</p></li>
+<li><p class="k t-caps">L0–L8 · 推理</p><p class="t-body">拓扑斯原生内核的九个层级，从语境景到基变换。语境是一个景，证据是景上的层，结论是一个整体截面——它只在局部数据能够粘合之处存在。</p></li>
+<li><p class="k t-caps">Topos-MoE · 路由</p><p class="t-body">专家按覆盖条件路由，而不按评分：只有当一组专家的能力区域覆盖全部目标时，这一组才被准入；粘合后的证明由内核整体检查。</p></li>
+<li><p class="k t-caps">RSL · M1–M3 · 发现</p><p class="t-body">升海循环从障碍出发，依次走到猜想、证明、新结构与新世界，每一步都有记录。元层把引擎自身的失败当作障碍来分析，并且只通过门禁扩展引擎。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="chapter wrap tight" id="moe" aria-labelledby="moe-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="moe-l"><span class="no">02</span><span class="lt">Topos-MoE</span></p>
+      <p class="lead t-lede gm-line">专家是其能力区域所对应的开子拓扑斯；能力区域是目标类别的一个下闭集。共声明六位专家，1.0 版路由其中三位；每个区域都先经内核准入，之后才会有目标派给该专家。</p>
+    </header>
+    <div class="arch gm-arch gm-flip rv">
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.png" width="720" height="720" alt="Topos-MoE 的七格玻璃蜂巢：中心是覆盖条件；环绕它的是三位已路由的专家及其能力区域，以及三位已声明、未路由的专家"></figure>
+      <ol class="layers gm-steps">
+<li><p class="k t-caps"><span class="gm-n">01</span>证明草图</p><p class="t-body">完整证明专家为命题写出一份证明草图，其中尚未完成的目标构成筛。</p></li>
+<li><p class="k t-caps"><span class="gm-n">02</span>分类</p><p class="t-body">闭合策略逐个尝试这些目标。能被闭合的目标属于类别 0，其余属于类别 1 或 2。</p></li>
+<li><p class="k t-caps"><span class="gm-n">03</span>覆盖</p><p class="t-body">只有当一组专家的区域包含筛中的全部类别时，这一组才被准入；否则，运行以未被覆盖的类别作为障碍返回，绝不返回残缺的证明。</p></li>
+<li><p class="k t-caps"><span class="gm-n">04</span>粘合与检查</p><p class="t-body">各目标的解被粘合进草图。只有通过内核的整体检查，证明才成立；本次运行的两份记录也由内核判定。</p></li>
+      </ol>
+    </div>
+    <ol class="grid3 gm-experts rv">
+<li class="glass"><p class="k t-caps"><span class="gm-id">E0</span><span class="gm-region">类别 0</span></p><h3 class="t-work-m">符号</h3><p class="t-small">Lean 与 Mathlib 的闭合策略与判定过程</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-id">E3</span><span class="gm-region">类别 0–1</span></p><h3 class="t-work-m">逐步搜索</h3><p class="t-small">BFS-Prover-V2-7B 结合 Lean 自身的搜索，每次推进一条策略</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-id">E2</span><span class="gm-region">类别 0–2</span></p><h3 class="t-work-m">完整证明</h3><p class="t-small">Goedel-Prover-V2-8B：写出完整证明，并依据内核的报错加以修正</p></li>
+    </ol>
+  </section>
+
+  <section class="chapter wrap tight" id="verified" aria-labelledby="ver-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="ver-l"><span class="no">03</span><span class="lt">已验证</span></p>
+      <p class="lead t-lede gm-line">引擎已产出的成果，每一项都附有任何人都能据以核查的记录。</p>
+    </header>
+    <article class="glass gm-feature rv">
+      <p class="k t-caps">研究成果</p>
+      <h3 class="t-work-l gm-ftitle" lang="en">Alien Hodge Motives and Grothendieck’s Standard Conjectures</h3>
+      <p class="t-lede gm-fsub" lang="en">Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives</p>
+      <p class="t-body gm-fbody">GAI-MUA 引擎的一项研究成果；研究全程借助引擎进行推理、发现数学结构、搜索与形式验证。论文提出 Alien Hodge Motives（AHM），并在文中所述的几何假设下证明：对三个非 CM 型超几何动机，在其超几何直和项的数值类上，相交形式在一个有限集与一个密度为零的素数集之外的所有素数处正定，且不依赖 Tate 猜想或 CM 提升。其算术核心已在 Lean 4 中验证。</p>
+      <dl class="gm-ffacts">
+<div><dd class="t-figure">113</dd><dt class="t-caps">页数</dt></div>
+<div><dd class="t-figure">210</dd><dt class="t-caps">Lean 4 定理</dt></div>
+<div><dd class="t-figure">3</dd><dt class="t-caps">标准公理</dt></div>
+<div><dd class="t-figure">66</dd><dt class="t-caps">Lean 模块</dt></div>
+      </dl>
+      <p class="gm-links"><a class="t-small" href="https://hexagonmath.org/2611.01265">Hexagon 2611.01265<span aria-hidden="true"> ↗</span></a><a class="t-small" href="https://doi.org/10.5281/zenodo.24618111">Zenodo 10.5281/zenodo.24618111<span aria-hidden="true"> ↗</span></a><a class="t-small" href="https://github.com/gai-mua/alien-hodge-motives">GitHub gai-mua/alien-hodge-motives<span aria-hidden="true"> ↗</span></a></p>
+      <p class="t-small gm-scope">范围：论文并未证明标准猜想；其主定理依赖文中所述的几何假设，所论对象为数值等价意义下的代数闭链。2026 年 11 月 28 日发表于 Hexagon，尚未经过同行评审。</p>
+    </article>
+    <div class="grid2 gm-cards rv">
+      <article class="glass gm-card">
+        <p class="k t-caps">工程规格</p>
+        <h3 class="t-work-m" lang="en">The Engineering Specification v1.0.0</h3>
+        <p class="t-body">共 1,724 页、1,716 条规范条款，每一条都可追溯到来源著作的印刷页码，以及实现它的代码与测试。其中 1,372 条已在 1.0 版实现；每条条款旁印出的状态由追溯矩阵生成。</p>
+      </article>
+      <article class="glass gm-card">
+        <p class="k t-caps">保证</p>
+        <h3 class="t-work-m">经检验，而非仅凭声明</h3>
+        <p class="t-body">一条已实现的条款必须同时具备实现模块、通过的测试与有效收据——即一个被测试杀死的代码变异体，或一份内核证明。1,642 个测试全部通过；1,382 个变异体全部被杀死（Python 69 个，Lean 1,313 个）；Lean 与 Python 在 9,192 个共享测试向量上结果一致；44 项软件门禁全部通过。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="chapter wrap tight" id="use" aria-labelledby="use-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="use-l"><span class="no">04</span><span class="lt">使用</span></p>
+      <p class="lead t-lede gm-line">可以在终端或程序中使用，也可以由任何支持 MCP 的语言模型调用。模型文件按版本与 SHA-256 固定；服务端只能证明，不能签名，也不能准入。</p>
+    </header>
+    <div class="gm-panels rv">
+      <figure class="glass gm-panel gm-wide">
+        <figcaption class="k t-caps">终端</figcaption>
+        <pre lang="en" class="gm-code"><code><span class="gm-p">$</span> gaimua models pull
+<span class="gm-p">$</span> gaimua doctor
+<span class="gm-p">$</span> gaimua prove &#34;∀ n : ℕ, (∑ i ∈ Finset.range (n + 1), i) * 2 = n * (n + 1)&#34; --open Finset</code></pre>
+      </figure>
+      <figure class="glass gm-panel gm-wide">
+        <figcaption class="k t-caps">MCP 服务端</figcaption>
+        <pre lang="en" class="gm-code"><code><span class="gm-p">$</span> gaimua mcp-serve --prove</code></pre>
+        <p class="t-small gm-note">共五个工具：lean_check、lean_step、lean_resolve、lean_premises 与 prove。</p>
+      </figure>
+      <figure class="glass gm-panel gm-wide">
+        <figcaption class="k t-caps">Claude Desktop</figcaption>
+        <pre lang="en" class="gm-code gm-json"><code>{
+  &#34;mcpServers&#34;: {
+    &#34;gai-mua-math&#34;: {
+      &#34;command&#34;: &#34;uv&#34;,
+      &#34;args&#34;: [&#34;run&#34;, &#34;--directory&#34;, &#34;/path/to/gai-mua/work/engine&#34;, &#34;gaimua&#34;, &#34;mcp-serve&#34;, &#34;--prove&#34;,
+               &#34;--import&#34;, &#34;GaiMua&#34;, &#34;--kernels&#34;, &#34;2&#34;],
+      &#34;env&#34;: {&#34;GAIMUA_MODELS&#34;: &#34;/path/to/models&#34;}
+    }
+  }
+}</code></pre>
+      </figure>
+    </div>
+    <p class="gm-more rv"><a class="t-nav" href="/zh/gai-mua/architecture/">架构<span aria-hidden="true"> →</span></a><a class="t-nav" href="/zh/gai-mua/open/">开源与接入<span aria-hidden="true"> →</span></a></p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hans" class="no-js" data-page="open">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="robots" content="noindex">
+<title>开放 · GAI-MUA Math</title>
+<meta name="description" content="安装 GAI-MUA Math，及其固定版本的模型、MCP 服务端、相关文档与许可。">
+<link rel="alternate" hreflang="en" href="/gai-mua/open/">
+<link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
+<script type="module" src="/gai-mua/static/js/site-5JLJKF5D.js"></script>
+</head>
+<body class="p-page">
+<a class="skip t-caps" href="#main">跳到正文</a>
+<canvas class="stage" aria-hidden="true" data-word="open" data-wordmark="/gai-mua/static/img/wordmark-open.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<p class="sample-banner t-caps">审阅样张——尚未发布</p><header class="bar">
+  <a class="mark t-mark" href="/zh/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+  <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="菜单" data-close="关闭">菜单</button>
+  <nav id="site-nav" aria-label="主导航">
+<a class="t-nav" href="/zh/gai-mua/">概览</a>
+<a class="t-nav" href="/zh/gai-mua/architecture/">架构</a>
+<a class="t-nav" href="/zh/gai-mua/replay/">回放</a>
+<a class="t-nav" href="/zh/gai-mua/open/" aria-current="page">开放</a>
+<a class="t-nav" href="https://grothendiecklab.com/zh/">Grothendieck Lab</a>
+  </nav>
+  <a class="lang t-nav" href="/gai-mua/open/" hreflang="en" lang="en" title="本页的英文版" aria-label="English"><span class="w">English</span><span class="s" aria-hidden="true">EN</span></a>
+</header>
+<main id="main">
+  <header class="page-head wrap">
+    <p class="kicker t-kicker">开源与接入</p>
+    <h1 class="name t-display" aria-label="Open"><span class="l" aria-hidden="true">O</span><span class="l" aria-hidden="true">P</span><span class="l" aria-hidden="true">E</span><span class="l" aria-hidden="true">N</span></h1>
+    <p class="lede t-lede">引擎、规格与研究成果全部开放。一切都已固定：工具链、库、模型，以及用于核对它们的摘要。</p>
+    <p class="src t-caps">Apache License 2.0 · CC BY-NC 4.0 · CC BY 4.0</p>
+  </header>
+
+  <section class="chapter wrap tight" id="install" aria-labelledby="in-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="in-l"><span class="no">01</span><span class="lt">安装</span></p>
+      <p class="lead t-lede gm-line">Lean 内核只需构建一次；Python 包需要 Python 3.12 或更高版本。安装检查依据实测结果选择运行配置：24 GB 显卡上两位证明专家同时驻留，8 GB 显卡上依次运行，其余情况只用闭合策略与内核。</p>
+    </header>
+    <ol class="gm-install rv">
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">01</span>构建内核：Lean v4.36.0-rc2，Mathlib b7fb16a940e9</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd work/lean &amp;&amp; lake exe cache get &amp;&amp; lake build gaimua-kernel</code></pre></li>
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">02</span>安装 Python 包</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd ../engine &amp;&amp; uv sync --frozen</code></pre></li>
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">03</span>检查本机</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> uv run gaimua doctor</code></pre></li>
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">04</span>下载专家模型（约 16 GB），每个文件都核对 SHA-256</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> uv run gaimua models pull</code></pre></li>
+    </ol>
+  </section>
+
+  <section class="chapter wrap tight" id="models" aria-labelledby="md-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="md-l"><span class="no">02</span><span class="lt">模型</span></p>
+      <p class="lead t-lede gm-line">GAI-MUA Math 1.0 不训练任何模型。各位专家使用各自许可下的开放权重模型，由用户自行下载，本项目不再分发；每个文件都按版本与 SHA-256 固定。</p>
+    </header>
+    <div class="glass gm-table rv"><table>
+      <thead><tr><th class="t-caps">专家</th><th class="t-caps">模型</th><th class="t-caps">文件</th><th class="t-caps">版本</th><th class="t-caps">SHA-256</th><th class="t-caps num">GiB</th></tr></thead>
+      <tbody>
+<tr><th class="t-role">E2</th><td class="t-body gm-left">Goedel-Prover-V2-8B<span class="gm-base">Goedel-LM/Goedel-Prover-V2-8B (Apache-2.0), base Qwen/Qwen3-8B</span></td><td class="gm-left"><code>mradermacher/Goedel-Prover-V2-8B-GGUF</code><br><code class="gm-dim">Goedel-Prover-V2-8B.Q4_K_M.gguf</code></td><td><code>43fab68ec717</code></td><td><code>919203ed088d6260…</code></td><td class="num">4.7</td></tr>
+<tr><th class="t-role">E3</th><td class="t-body gm-left">BFS-Prover-V2-7B<span class="gm-base">ByteDance-Seed/BFS-Prover-V2-7B (Apache-2.0), base Qwen/Qwen2.5-Math-7B</span></td><td class="gm-left"><code>mradermacher/BFS-Prover-V2-7B-GGUF</code><br><code class="gm-dim">BFS-Prover-V2-7B.Q6_K.gguf</code></td><td><code>f50ff1539348</code></td><td><code>36d24d2f506bb261…</code></td><td class="num">5.8</td></tr>
+<tr><th class="t-role">E4</th><td class="t-body gm-left">Qwen2.5-Coder-7B-Instruct<span class="gm-base">Qwen/Qwen2.5-Coder-7B-Instruct (Apache-2.0)</span></td><td class="gm-left"><code>bartowski/Qwen2.5-Coder-7B-Instruct-GGUF</code><br><code class="gm-dim">Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf</code></td><td><code>1f629da0c8be</code></td><td><code>1664fccab734674a…</code></td><td class="num">4.4</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="chapter wrap tight" id="mcp" aria-labelledby="mcp-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="mcp-l"><span class="no">03</span><span class="lt">MCP</span></p>
+      <p class="lead t-lede gm-line">gaimua mcp-serve --prove 通过标准输入输出，向任何 MCP 客户端提供内核与引擎。服务端不持有存储写入权限，也不持有签名密钥：模型可以把任何想法交给内核检验，但不能准入、签名或提升任何东西。</p>
+    </header>
+    <div class="gm-panels rv">
+      <div class="glass gm-panel gm-wide">
+        <dl class="gm-tools">
+<div><dt><code>lean_check</code></dt><dd class="t-small">用 Lean 内核检查一个证明，只允许三条标准公理。</dd></div>
+<div><dt><code>lean_step</code></dt><dd class="t-small">运行一段策略前缀，报告尚余的目标。</dd></div>
+<div><dt><code>lean_resolve</code></dt><dd class="t-small">为库中已更名或已弃用的名字给出现行名称。</dd></div>
+<div><dt><code>lean_premises</code></dt><dd class="t-small">检索库中与命题最相关的定理。</dd></div>
+<div><dt><code>prove</code></dt><dd class="t-small">用 Topos-MoE 证明命题：返回内核接受的证明及每个目标所用的专家，或者返回障碍。</dd></div>
+        </dl>
+      </div>
+      <figure class="glass gm-panel gm-wide">
+        <figcaption class="k t-caps">Claude Desktop</figcaption>
+        <pre lang="en" class="gm-code gm-json"><code>{
+  &#34;mcpServers&#34;: {
+    &#34;gai-mua-math&#34;: {
+      &#34;command&#34;: &#34;uv&#34;,
+      &#34;args&#34;: [&#34;run&#34;, &#34;--directory&#34;, &#34;/path/to/gai-mua/work/engine&#34;, &#34;gaimua&#34;, &#34;mcp-serve&#34;, &#34;--prove&#34;,
+               &#34;--import&#34;, &#34;GaiMua&#34;, &#34;--kernels&#34;, &#34;2&#34;],
+      &#34;env&#34;: {&#34;GAIMUA_MODELS&#34;: &#34;/path/to/models&#34;}
+    }
+  }
+}</code></pre>
+      </figure>
+    </div>
+  </section>
+
+  <section class="chapter wrap tight" id="documents" aria-labelledby="dc-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="dc-l"><span class="no">04</span><span class="lt">文档与许可</span></p>
+    </header>
+    <ol class="grid2 gm-docs rv">
+<li class="glass"><p class="k t-caps">Apache License 2.0</p><h3 class="t-work-m">引擎</h3><p class="t-small">源代码、Lean 库与数据模式</p></li>
+<li class="glass"><p class="k t-caps">CC BY-NC 4.0</p><h3 class="t-work-m">The Engineering Specification v1.0.0</h3><p class="t-small">共 1,724 页；其中的代码清单与数据模式另以 Apache 2.0 提供</p></li>
+<li class="glass"><p class="k t-caps">CC BY 4.0</p><h3 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24745118">引擎论文<span aria-hidden="true"> ↗</span></a></h3><p class="t-small">GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery</p></li>
+<li class="glass"><p class="k t-caps">CC BY 4.0</p><h3 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24618111">Alien Hodge Motives<span aria-hidden="true"> ↗</span></a></h3><p class="t-small">113 页；Lean 配套代码以 Apache 2.0 发布</p></li>
+<li class="glass"><p class="k t-caps">Apache License 2.0</p><h3 class="t-work-m">专家模型</h3><p class="t-small">Goedel-Prover-V2-8B、BFS-Prover-V2-7B、Qwen2.5-Coder-7B-Instruct</p></li>
+    </ol>
+    <p class="src t-caps rv">1.0.0 版已发布：引擎、规格与论文各有独立的 DOI 与仓库。</p>
+  </section>
+
+  <section class="chapter wrap tight" id="cite" aria-labelledby="ct-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="ct-l"><span class="no">05</span><span class="lt">引用</span></p>
+    </header>
+    <blockquote class="glass gm-cite rv"><p class="t-body" lang="en">Vincent Liu. Alien Hodge Motives and Grothendieck’s Standard Conjectures: Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives. Version 1.0.0, November 2026. Zenodo, doi:10.5281/zenodo.24618111; Hexagon 2611.01265.</p></blockquote>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+  </div>
+</footer>
+</body>
+</html>

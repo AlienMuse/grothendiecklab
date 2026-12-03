@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans" class="no-js" data-page="replay">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="robots" content="noindex">
+<title>回放 · GAI-MUA Math</title>
+<meta name="description" content="一次 Topos-MoE 运行，按引擎的记录逐步重现。">
+<link rel="alternate" hreflang="en" href="/gai-mua/replay/">
+<link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
+<script type="module" src="/gai-mua/static/js/site-5JLJKF5D.js"></script>
+</head>
+<body class="p-page">
+<a class="skip t-caps" href="#main">跳到正文</a>
+<canvas class="stage" aria-hidden="true" data-word="replay" data-wordmark="/gai-mua/static/img/wordmark-replay.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<p class="sample-banner t-caps">审阅样张——尚未发布</p><header class="bar">
+  <a class="mark t-mark" href="/zh/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+  <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="菜单" data-close="关闭">菜单</button>
+  <nav id="site-nav" aria-label="主导航">
+<a class="t-nav" href="/zh/gai-mua/">概览</a>
+<a class="t-nav" href="/zh/gai-mua/architecture/">架构</a>
+<a class="t-nav" href="/zh/gai-mua/replay/" aria-current="page">回放</a>
+<a class="t-nav" href="/zh/gai-mua/open/">开放</a>
+<a class="t-nav" href="https://grothendiecklab.com/zh/">Grothendieck Lab</a>
+  </nav>
+  <a class="lang t-nav" href="/gai-mua/replay/" hreflang="en" lang="en" title="本页的英文版" aria-label="English"><span class="w">English</span><span class="s" aria-hidden="true">EN</span></a>
+</header>
+<main id="main">
+  <header class="page-head wrap">
+    <p class="kicker t-kicker">一次运行，照实记录</p>
+    <h1 class="name t-display" aria-label="Replay"><span class="l" aria-hidden="true">R</span><span class="l" aria-hidden="true">E</span><span class="l" aria-hidden="true">P</span><span class="l" aria-hidden="true">L</span><span class="l" aria-hidden="true">A</span><span class="l" aria-hidden="true">Y</span></h1>
+    <p class="lede t-lede">一条命题走完 Topos-MoE 的全过程。每一步都是引擎自己的记录，证明是内核所接受的那一份。</p>
+    <p class="src t-caps">work/release/E4-SMOKE.json</p>
+  </header>
+
+  <section class="chapter wrap tight" id="statement" aria-labelledby="st-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="st-l"><span class="no">01</span><span class="lt">命题</span></p>
+    </header>
+    <pre lang="en" class="glass gm-code gm-stmt rv"><code>∀ n : ℕ, (∑ i ∈ Finset.range (n + 1), i) * 2 = n * (n + 1)</code></pre>
+  </section>
+
+  <section class="chapter wrap tight" id="run" aria-labelledby="run-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="run-l"><span class="no">02</span><span class="lt">运行</span></p>
+    </header>
+    <ol class="gm-timeline rv">
+<li class="glass done"><span class="no t-caps">内核</span><span class="t-work-m">E0 已准入</span><span class="t-small">能力区域 [0]：子终对象；专家即其开子拓扑斯</span></li>
+<li class="glass done"><span class="no t-caps">内核</span><span class="t-work-m">E3 已准入</span><span class="t-small">能力区域 [0, 1]：子终对象；专家即其开子拓扑斯</span></li>
+<li class="glass done"><span class="no t-caps">内核</span><span class="t-work-m">E2 已准入</span><span class="t-small">能力区域 [0, 1, 2]：子终对象；专家即其开子拓扑斯</span></li>
+      <li class="glass"><span class="no t-caps">E0</span><span class="t-work-m">闭合策略</span><span class="t-small">闭合策略未能直接完成该命题</span></li>
+<li class="glass done"><span class="no t-caps">E2</span><span class="t-work-m">G-proof direct 1</span><span class="t-small">目标：statement · 类别 2</span></li>
+      <li class="glass done"><span class="no t-caps">内核</span><span class="t-work-m">证明已被接受</span><span class="t-small">RoutedFamily Success · ExpertGluingRecord Success</span></li>
+    </ol>
+  </section>
+
+  <section class="chapter wrap tight" id="proof" aria-labelledby="pf-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="pf-l"><span class="no">03</span><span class="lt">证明</span></p>
+    </header>
+    <pre lang="en" class="glass gm-code gm-proof rv"><code>by
+  have h₀ : ∀ n : ℕ, (∑ i ∈ Finset.range (n + 1), i) = n * (n + 1) / 2 := by
+    intro n
+    have h₁ : ∑ i ∈ Finset.range (n + 1), i = n * (n + 1) / 2 := by
+      have h₂ : ∑ i ∈ Finset.range (n + 1), i = n * (n + 1) / 2 := by
+        rw [Finset.sum_range_id]
+        &lt;;&gt;
+        simp [Nat.mul_succ, Nat.add_assoc]
+        &lt;;&gt;
+        ring_nf
+        &lt;;&gt;
+        omega
+      exact h₂
+    exact h₁
+  intro n
+  rw [h₀]
+  have h₁ : n * (n + 1) / 2 * 2 = n * (n + 1) := by
+    have h₂ : n * (n + 1) % 2 = 0 := by
+      have h₃ : n * (n + 1) % 2 = 0 := by
+        have h₄ : n % 2 = 0 ∨ n % 2 = 1 := by omega
+        rcases h₄ with (h₄ | h₄) &lt;;&gt; simp [h₄, Nat.mul_mod, Nat.add_mod, Nat.mod_mod, Nat.mod_eq_of_lt]
+        &lt;;&gt; ring_nf at *
+        &lt;;&gt; omega
+      exact h₃
+    have h₃ : n * (n + 1) / 2 * 2 = n * (n + 1) := by
+      have h₄ : n * (n + 1) % 2 = 0 := h₂
+      have h₅ : n * (n + 1) / 2 * 2 = n * (n + 1) := by
+        have h₆ : n * (n + 1) = 2 * (n * (n + 1) / 2) := by
+          omega
+        omega
+      exact h₅
+    exact h₃
+  omega</code></pre>
+    <p class="src t-caps rv">命题 sha256 df52c556cf399b2c · declarations checked by the kernel 15.2 s · E2 G-proof 99.8 s</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" class="no-js" data-page="replay">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="robots" content="noindex">
+<title>Replay · GAI-MUA Math</title>
+<meta name="description" content="One run of Topos-MoE, step by step, as the engine recorded it.">
+<link rel="alternate" hreflang="zh-Hans" href="/zh/gai-mua/replay/">
+<link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
+<script type="module" src="/gai-mua/static/js/site-5JLJKF5D.js"></script>
+</head>
+<body class="p-page">
+<a class="skip t-caps" href="#main">Skip to content</a>
+<canvas class="stage" aria-hidden="true" data-word="replay" data-wordmark="/gai-mua/static/img/wordmark-replay.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<p class="sample-banner t-caps">Sample for review — not published</p><header class="bar">
+  <a class="mark t-mark" href="/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+  <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="Menu" data-close="Close">Menu</button>
+  <nav id="site-nav" aria-label="Site">
+<a class="t-nav" href="/gai-mua/">Overview</a>
+<a class="t-nav" href="/gai-mua/architecture/">Architecture</a>
+<a class="t-nav" href="/gai-mua/replay/" aria-current="page">Replay</a>
+<a class="t-nav" href="/gai-mua/open/">Open</a>
+<a class="t-nav" href="https://grothendiecklab.com/">Grothendieck Lab</a>
+  </nav>
+  <a class="lang t-nav" href="/zh/gai-mua/replay/" hreflang="zh-Hans" lang="zh-Hans" title="This page in Chinese" aria-label="中文"><span class="w">中文</span><span class="s" aria-hidden="true">中</span></a>
+</header>
+<main id="main">
+  <header class="page-head wrap">
+    <p class="kicker t-kicker">A run, as recorded</p>
+    <h1 class="name t-display" aria-label="Replay"><span class="l" aria-hidden="true">R</span><span class="l" aria-hidden="true">E</span><span class="l" aria-hidden="true">P</span><span class="l" aria-hidden="true">L</span><span class="l" aria-hidden="true">A</span><span class="l" aria-hidden="true">Y</span></h1>
+    <p class="lede t-lede">One statement through Topos-MoE. Each step is the engine&#39;s own record, and the proof is the one the kernel accepted.</p>
+    <p class="src t-caps">work/release/E4-SMOKE.json</p>
+  </header>
+
+  <section class="chapter wrap tight" id="statement" aria-labelledby="st-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="st-l"><span class="no">01</span><span class="lt">The statement</span></p>
+    </header>
+    <pre lang="en" class="glass gm-code gm-stmt rv"><code>∀ n : ℕ, (∑ i ∈ Finset.range (n + 1), i) * 2 = n * (n + 1)</code></pre>
+  </section>
+
+  <section class="chapter wrap tight" id="run" aria-labelledby="run-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="run-l"><span class="no">02</span><span class="lt">The run</span></p>
+    </header>
+    <ol class="gm-timeline rv">
+<li class="glass done"><span class="no t-caps">kernel</span><span class="t-work-m">E0 admitted</span><span class="t-small">competence region [0]: a subterminal object; the expert is its open sub-topos</span></li>
+<li class="glass done"><span class="no t-caps">kernel</span><span class="t-work-m">E3 admitted</span><span class="t-small">competence region [0, 1]: a subterminal object; the expert is its open sub-topos</span></li>
+<li class="glass done"><span class="no t-caps">kernel</span><span class="t-work-m">E2 admitted</span><span class="t-small">competence region [0, 1, 2]: a subterminal object; the expert is its open sub-topos</span></li>
+      <li class="glass"><span class="no t-caps">E0</span><span class="t-work-m">Closers</span><span class="t-small">no closer finishes the statement</span></li>
+<li class="glass done"><span class="no t-caps">E2</span><span class="t-work-m">G-proof direct 1</span><span class="t-small">goal: statement · class 2</span></li>
+      <li class="glass done"><span class="no t-caps">kernel</span><span class="t-work-m">Proof accepted</span><span class="t-small">RoutedFamily Success · ExpertGluingRecord Success</span></li>
+    </ol>
+  </section>
+
+  <section class="chapter wrap tight" id="proof" aria-labelledby="pf-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="pf-l"><span class="no">03</span><span class="lt">The proof</span></p>
+    </header>
+    <pre lang="en" class="glass gm-code gm-proof rv"><code>by
+  have h₀ : ∀ n : ℕ, (∑ i ∈ Finset.range (n + 1), i) = n * (n + 1) / 2 := by
+    intro n
+    have h₁ : ∑ i ∈ Finset.range (n + 1), i = n * (n + 1) / 2 := by
+      have h₂ : ∑ i ∈ Finset.range (n + 1), i = n * (n + 1) / 2 := by
+        rw [Finset.sum_range_id]
+        &lt;;&gt;
+        simp [Nat.mul_succ, Nat.add_assoc]
+        &lt;;&gt;
+        ring_nf
+        &lt;;&gt;
+        omega
+      exact h₂
+    exact h₁
+  intro n
+  rw [h₀]
+  have h₁ : n * (n + 1) / 2 * 2 = n * (n + 1) := by
+    have h₂ : n * (n + 1) % 2 = 0 := by
+      have h₃ : n * (n + 1) % 2 = 0 := by
+        have h₄ : n % 2 = 0 ∨ n % 2 = 1 := by omega
+        rcases h₄ with (h₄ | h₄) &lt;;&gt; simp [h₄, Nat.mul_mod, Nat.add_mod, Nat.mod_mod, Nat.mod_eq_of_lt]
+        &lt;;&gt; ring_nf at *
+        &lt;;&gt; omega
+      exact h₃
+    have h₃ : n * (n + 1) / 2 * 2 = n * (n + 1) := by
+      have h₄ : n * (n + 1) % 2 = 0 := h₂
+      have h₅ : n * (n + 1) / 2 * 2 = n * (n + 1) := by
+        have h₆ : n * (n + 1) = 2 * (n * (n + 1) / 2) := by
+          omega
+        omega
+      exact h₅
+    exact h₃
+  omega</code></pre>
+    <p class="src t-caps rv">statement sha256 df52c556cf399b2c · declarations checked by the kernel 15.2 s · E2 G-proof 99.8 s</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+  </div>
+</footer>
+</body>
+</html>

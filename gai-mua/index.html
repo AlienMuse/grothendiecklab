@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" class="no-js" data-page="gaimua">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#02030a">
+<meta name="robots" content="noindex">
+<title>GAI-MUA Math 1.0 (Topos-MoE) · Grothendieck Lab</title>
+<meta name="description" content="A verification-first engine for recursive mathematical discovery. Experts are routed by coverage, and every proof is checked by the Lean kernel.">
+<link rel="alternate" hreflang="zh-Hans" href="/zh/gai-mua/">
+<link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
+<script type="module" src="/gai-mua/static/js/site-5JLJKF5D.js"></script>
+</head>
+<body class="p-page">
+<a class="skip t-caps" href="#main">Skip to content</a>
+<canvas class="stage" aria-hidden="true" data-word="gaimua" data-wordmark="/gai-mua/static/img/wordmark-gaimua.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<div class="poster" aria-hidden="true"></div>
+<p class="sample-banner t-caps">Sample for review — not published</p><header class="bar">
+  <a class="mark t-mark" href="/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+  <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="Menu" data-close="Close">Menu</button>
+  <nav id="site-nav" aria-label="Site">
+<a class="t-nav" href="/gai-mua/" aria-current="page">Overview</a>
+<a class="t-nav" href="/gai-mua/architecture/">Architecture</a>
+<a class="t-nav" href="/gai-mua/replay/">Replay</a>
+<a class="t-nav" href="/gai-mua/open/">Open</a>
+<a class="t-nav" href="https://grothendiecklab.com/">Grothendieck Lab</a>
+  </nav>
+  <a class="lang t-nav" href="/zh/gai-mua/" hreflang="zh-Hans" lang="zh-Hans" title="This page in Chinese" aria-label="中文"><span class="w">中文</span><span class="s" aria-hidden="true">中</span></a>
+</header>
+<main id="main">
+  <header class="page-head wrap">
+    <p class="kicker t-kicker">GAI-MUA Math 1.0 · Topos-MoE</p>
+    <h1 class="name t-display" aria-label="GAI-MUA"><span class="l" aria-hidden="true">G</span><span class="l" aria-hidden="true">A</span><span class="l" aria-hidden="true">I</span><span class="l" aria-hidden="true">-</span><span class="l" aria-hidden="true">M</span><span class="l" aria-hidden="true">U</span><span class="l" aria-hidden="true">A</span></h1>
+    <p class="lede t-lede">A verification-first engine for recursive mathematical discovery. Its experts are routed by coverage, and every proof it returns has been checked by the Lean kernel.</p>
+    <p class="src t-caps">Grothendieck Lab · WiseMotif.ai</p>
+    <dl class="stats s4 gm-stats">
+      <div><dt class="t-caps">Specification</dt><dd class="t-figure">1,724<span class="of"> pages</span></dd></div>
+      <div><dt class="t-caps">Requirements implemented</dt><dd class="t-figure">1,372<span class="of"> / 1,716</span></dd></div>
+      <div><dt class="t-caps">Tests passing</dt><dd class="t-figure">1,642</dd></div>
+      <div><dt class="t-caps">Lean kernel</dt><dd class="t-figure">v4.36.0<span class="of"> rc2</span></dd></div>
+    </dl>
+  </header>
+
+  <section class="chapter wrap tight" id="engine" aria-labelledby="engine-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="engine-l"><span class="no">01</span><span class="lt">The engine</span></p>
+    </header>
+    <div class="arch gm-arch rv">
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-engine.png" width="720" height="720" alt="The engine as seven cells of glass: the Lean kernel at the centre; round it the topos-native kernel, Topos-MoE, the rising-sea loop, the meta-layer, the universe of worlds and the interface"></figure>
+      <ol class="layers">
+<li><p class="k t-caps">R0 · The judge</p><p class="t-body">The Lean kernel is the only judge. A proof is accepted when the kernel replays it using no axioms beyond propext, Classical.choice and Quot.sound, and no other part of the engine can accept one.</p></li>
+<li><p class="k t-caps">L0–L8 · Reasoning</p><p class="t-body">Nine layers of a topos-native kernel, from the context site to change of base. A context is a site, the evidence a sheaf, and a conclusion a global section that exists only where the local data glue.</p></li>
+<li><p class="k t-caps">Topos-MoE · Routing</p><p class="t-body">Experts are routed by coverage, not by score: a family is admitted only when its competence regions cover every goal, and the kernel checks the glued proof whole.</p></li>
+<li><p class="k t-caps">RSL · M1–M3 · Discovery</p><p class="t-body">The rising-sea loop goes from an obstruction to a conjecture, a proof, a new structure and a new world, and records every step. The meta-layer reads the engine&#39;s own failures as obstructions and extends the engine only through a gate.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="chapter wrap tight" id="moe" aria-labelledby="moe-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="moe-l"><span class="no">02</span><span class="lt">Topos-MoE</span></p>
+      <p class="lead t-lede gm-line">An expert is the open sub-topos of its competence region: a down-closed set of goal classes. Six experts are declared; in 1.0 three are routed, and the kernel admits each region before any goal reaches it.</p>
+    </header>
+    <div class="arch gm-arch gm-flip rv">
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.png" width="720" height="720" alt="Topos-MoE as seven cells of glass: the coverage condition at the centre; round it the three routed experts with their competence regions, and the three declared but not routed"></figure>
+      <ol class="layers gm-steps">
+<li><p class="k t-caps"><span class="gm-n">01</span>Sketch</p><p class="t-body">The whole-proof expert writes a proof of the statement. The goals it leaves open form the sieve.</p></li>
+<li><p class="k t-caps"><span class="gm-n">02</span>Classify</p><p class="t-body">The closers try each open goal. A goal they finish is of class 0; the others are of class 1 or 2.</p></li>
+<li><p class="k t-caps"><span class="gm-n">03</span>Cover</p><p class="t-body">A family is admitted only when its regions contain every class of the sieve. Otherwise the run returns the uncovered classes as its obstruction, never a partial proof.</p></li>
+<li><p class="k t-caps"><span class="gm-n">04</span>Glue and check</p><p class="t-body">The solutions are glued into the sketch. The proof stands only when the kernel checks it whole, and the kernel also judges the run&#39;s two records.</p></li>
+      </ol>
+    </div>
+    <ol class="grid3 gm-experts rv">
+<li class="glass"><p class="k t-caps"><span class="gm-id">E0</span><span class="gm-region">class 0</span></p><h3 class="t-work-m">Symbolic</h3><p class="t-small">The closing tactics and decision procedures of Lean and Mathlib</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-id">E3</span><span class="gm-region">classes 0–1</span></p><h3 class="t-work-m">Step search</h3><p class="t-small">BFS-Prover-V2-7B with Lean&#39;s own search, one tactic at a time</p></li>
+<li class="glass"><p class="k t-caps"><span class="gm-id">E2</span><span class="gm-region">classes 0–2</span></p><h3 class="t-work-m">Whole proof</h3><p class="t-small">Goedel-Prover-V2-8B: whole proofs, repaired against the kernel&#39;s messages</p></li>
+    </ol>
+  </section>
+
+  <section class="chapter wrap tight" id="verified" aria-labelledby="ver-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="ver-l"><span class="no">03</span><span class="lt">Verified</span></p>
+      <p class="lead t-lede gm-line">What the engine has produced, each with the record that lets anyone check it.</p>
+    </header>
+    <article class="glass gm-feature rv">
+      <p class="k t-caps">Research result</p>
+      <h3 class="t-work-l gm-ftitle" lang="en">Alien Hodge Motives and Grothendieck’s Standard Conjectures</h3>
+      <p class="t-lede gm-fsub" lang="en">Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives</p>
+      <p class="t-body gm-fbody">A research result of the GAI-MUA engine, used throughout for reasoning, the discovery of mathematical structure, search and formal verification. The paper introduces Alien Hodge Motives and proves, under stated geometric hypotheses, that the intersection form is positive definite on numerical classes in the hypergeometric summand of three non-CM motives, at all primes outside a finite set and a set of density zero, without the Tate conjecture or CM lifts. Its arithmetic core is verified in Lean 4.</p>
+      <dl class="gm-ffacts">
+<div><dd class="t-figure">113</dd><dt class="t-caps">pages</dt></div>
+<div><dd class="t-figure">210</dd><dt class="t-caps">theorems in Lean 4</dt></div>
+<div><dd class="t-figure">3</dd><dt class="t-caps">standard axioms</dt></div>
+<div><dd class="t-figure">66</dd><dt class="t-caps">Lean modules</dt></div>
+      </dl>
+      <p class="gm-links"><a class="t-small" href="https://hexagonmath.org/2611.01265">Hexagon 2611.01265<span aria-hidden="true"> ↗</span></a><a class="t-small" href="https://doi.org/10.5281/zenodo.24618111">Zenodo 10.5281/zenodo.24618111<span aria-hidden="true"> ↗</span></a><a class="t-small" href="https://github.com/gai-mua/alien-hodge-motives">GitHub gai-mua/alien-hodge-motives<span aria-hidden="true"> ↗</span></a></p>
+      <p class="t-small gm-scope">Scope: the paper does not prove the standard conjectures; its main theorem rests on stated geometric hypotheses and concerns cycles modulo numerical equivalence. Published on Hexagon on 28 November 2026; not refereed.</p>
+    </article>
+    <div class="grid2 gm-cards rv">
+      <article class="glass gm-card">
+        <p class="k t-caps">Specification</p>
+        <h3 class="t-work-m" lang="en">The Engineering Specification v1.0.0</h3>
+        <p class="t-body">1,724 pages and 1,716 normative requirements, each traced to the printed page of its source and to the code and tests that implement it. 1,372 are implemented in 1.0, and the status printed beside each is generated from the traceability matrix.</p>
+      </article>
+      <article class="glass gm-card">
+        <p class="k t-caps">Assurance</p>
+        <h3 class="t-work-m">Checked, not asserted</h3>
+        <p class="t-body">An implemented requirement has an implementing module, a passing test and an effective receipt: a mutant of its code that the tests kill, or a kernel proof. 1,642 tests pass; 1,382 mutants are killed (69 in Python, 1,313 in Lean); Lean and Python agree on 9,192 shared vectors; 44 software gates pass.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="chapter wrap tight" id="use" aria-labelledby="use-l">
+    <header class="ch-head rv">
+      <p class="label t-label" id="use-l"><span class="no">04</span><span class="lt">Use it</span></p>
+      <p class="lead t-lede gm-line">From a terminal, from a program, or from any language model that speaks MCP. The model files are pinned by revision and SHA-256, and the server can prove but cannot sign or admit.</p>
+    </header>
+    <div class="gm-panels rv">
+      <figure class="glass gm-panel gm-wide">
+        <figcaption class="k t-caps">Terminal</figcaption>
+        <pre lang="en" class="gm-code"><code><span class="gm-p">$</span> gaimua models pull
+<span class="gm-p">$</span> gaimua doctor
+<span class="gm-p">$</span> gaimua prove &#34;∀ n : ℕ, (∑ i ∈ Finset.range (n + 1), i) * 2 = n * (n + 1)&#34; --open Finset</code></pre>
+      </figure>
+      <figure class="glass gm-panel gm-wide">
+        <figcaption class="k t-caps">MCP server</figcaption>
+        <pre lang="en" class="gm-code"><code><span class="gm-p">$</span> gaimua mcp-serve --prove</code></pre>
+        <p class="t-small gm-note">Five tools: lean_check, lean_step, lean_resolve, lean_premises and prove.</p>
+      </figure>
+      <figure class="glass gm-panel gm-wide">
+        <figcaption class="k t-caps">Claude Desktop</figcaption>
+        <pre lang="en" class="gm-code gm-json"><code>{
+  &#34;mcpServers&#34;: {
+    &#34;gai-mua-math&#34;: {
+      &#34;command&#34;: &#34;uv&#34;,
+      &#34;args&#34;: [&#34;run&#34;, &#34;--directory&#34;, &#34;/path/to/gai-mua/work/engine&#34;, &#34;gaimua&#34;, &#34;mcp-serve&#34;, &#34;--prove&#34;,
+               &#34;--import&#34;, &#34;GaiMua&#34;, &#34;--kernels&#34;, &#34;2&#34;],
+      &#34;env&#34;: {&#34;GAIMUA_MODELS&#34;: &#34;/path/to/models&#34;}
+    }
+  }
+}</code></pre>
+      </figure>
+    </div>
+    <p class="gm-more rv"><a class="t-nav" href="/gai-mua/architecture/">The architecture<span aria-hidden="true"> →</span></a><a class="t-nav" href="/gai-mua/open/">Open source and access<span aria-hidden="true"> →</span></a></p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+  </div>
+</footer>
+</body>
+</html>
