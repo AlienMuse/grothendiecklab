@@ -57,8 +57,8 @@
       <p class="lead t-lede gm-line">Lean 内核只需构建一次；Python 包需要 Python 3.12 或更高版本。安装检查依据实测结果选择运行配置：24 GB 显卡上两位证明专家同时驻留，8 GB 显卡上依次运行，其余情况只用闭合策略与内核。</p>
     </header>
     <ol class="gm-install rv">
-<li class="glass"><p class="k t-small"><span class="gm-n t-caps">01</span>构建内核：Lean v4.36.0-rc2，Mathlib b7fb16a940e9</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd work/lean &amp;&amp; lake exe cache get &amp;&amp; lake build gaimua-kernel</code></pre></li>
-<li class="glass"><p class="k t-small"><span class="gm-n t-caps">02</span>安装 Python 包</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd ../engine &amp;&amp; uv sync --frozen</code></pre></li>
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">01</span>构建内核：Lean v4.36.0-rc2，Mathlib b7fb16a940e9</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd lean &amp;&amp; lake exe cache get &amp;&amp; lake build gaimua-kernel</code></pre></li>
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">02</span>安装 Python 包</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd .. &amp;&amp; uv sync --frozen</code></pre></li>
 <li class="glass"><p class="k t-small"><span class="gm-n t-caps">03</span>检查本机</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> uv run gaimua doctor</code></pre></li>
 <li class="glass"><p class="k t-small"><span class="gm-n t-caps">04</span>下载专家模型（约 16 GB），每个文件都核对 SHA-256</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> uv run gaimua models pull</code></pre></li>
     </ol>
@@ -115,8 +115,9 @@
       <p class="label t-label" id="dc-l"><span class="no">04</span><span class="lt">文档与许可</span></p>
     </header>
     <ol class="grid2 gm-docs rv">
-<li class="glass"><p class="k t-caps">Apache License 2.0</p><h2 class="t-work-m">引擎</h2><p class="t-small">源代码、Lean 库与数据模式</p></li>
-<li class="glass"><p class="k t-caps">CC BY-NC 4.0</p><h2 class="t-work-m">The Engineering Specification v1.0.0</h2><p class="t-small">共 1,724 页；其中的代码清单与数据模式另以 Apache 2.0 提供</p></li>
+<li class="glass"><p class="k t-caps">Apache License 2.0</p><h2 class="t-work-m"><a href="https://github.com/gai-mua/gai-mua-math">引擎<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">源代码、Lean 库与数据模式</p></li>
+<li class="glass"><p class="k t-caps">Apache License 2.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24745089">引擎存档记录<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">Zenodo 上的 1.0.0 版：tag v1.0.0 的归档及其 SHA-256</p></li>
+<li class="glass"><p class="k t-caps">CC BY-NC 4.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24745109">The Engineering Specification v1.0.0<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">共 1,724 页；其中的代码清单与数据模式另以 Apache 2.0 提供</p></li>
 <li class="glass"><p class="k t-caps">CC BY 4.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24745118">引擎论文<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery</p></li>
 <li class="glass"><p class="k t-caps">CC BY 4.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24618111">Alien Hodge Motives<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">113 页；Lean 配套代码以 Apache 2.0 发布</p></li>
 <li class="glass"><p class="k t-caps">Apache License 2.0</p><h2 class="t-work-m">专家模型</h2><p class="t-small">Goedel-Prover-V2-8B、BFS-Prover-V2-7B、Qwen2.5-Coder-7B-Instruct</p></li>
@@ -128,7 +129,7 @@
     <header class="ch-head rv">
       <p class="label t-label" id="ct-l"><span class="no">05</span><span class="lt">引用</span></p>
     </header>
-    <blockquote class="glass gm-cite rv"><p class="t-body" lang="en">Vincent Liu. Alien Hodge Motives and Grothendieck’s Standard Conjectures: Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives. Version 1.0.0, November 2026. Zenodo, doi:10.5281/zenodo.24618111; Hexagon 2611.01265.</p></blockquote>
+    <blockquote class="glass gm-cite rv"><p class="t-body" lang="en">Vincent Liu. GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery. Version 1.0.0, December 2026. Zenodo, doi:10.5281/zenodo.24745118.</p></blockquote>
   </section>
 </main>
 <footer class="foot">

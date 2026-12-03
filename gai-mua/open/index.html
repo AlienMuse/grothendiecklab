@@ -57,8 +57,8 @@
       <p class="lead t-lede gm-line">The Lean kernel is built once; the package needs Python 3.12 or later. The installation check chooses a profile from what it measures: both proof experts resident on a 24 GB GPU, one after the other on 8 GB, or the closers and the kernel alone.</p>
     </header>
     <ol class="gm-install rv">
-<li class="glass"><p class="k t-small"><span class="gm-n t-caps">01</span>Build the kernel: Lean v4.36.0-rc2, Mathlib b7fb16a940e9</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd work/lean &amp;&amp; lake exe cache get &amp;&amp; lake build gaimua-kernel</code></pre></li>
-<li class="glass"><p class="k t-small"><span class="gm-n t-caps">02</span>Install the package</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd ../engine &amp;&amp; uv sync --frozen</code></pre></li>
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">01</span>Build the kernel: Lean v4.36.0-rc2, Mathlib b7fb16a940e9</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd lean &amp;&amp; lake exe cache get &amp;&amp; lake build gaimua-kernel</code></pre></li>
+<li class="glass"><p class="k t-small"><span class="gm-n t-caps">02</span>Install the package</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> cd .. &amp;&amp; uv sync --frozen</code></pre></li>
 <li class="glass"><p class="k t-small"><span class="gm-n t-caps">03</span>Check the machine</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> uv run gaimua doctor</code></pre></li>
 <li class="glass"><p class="k t-small"><span class="gm-n t-caps">04</span>Fetch the expert models, about 16 GB, each checked by SHA-256</p><pre lang="en" class="gm-code"><code><span class="gm-p">$</span> uv run gaimua models pull</code></pre></li>
     </ol>
@@ -116,6 +116,7 @@
     </header>
     <ol class="grid2 gm-docs rv">
 <li class="glass"><p class="k t-caps">Apache License 2.0</p><h2 class="t-work-m"><a href="https://github.com/gai-mua/gai-mua-math">The engine<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">Source code, Lean library and schemas</p></li>
+<li class="glass"><p class="k t-caps">Apache License 2.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24745089">The engine record<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">Version 1.0.0 on Zenodo: the archive of tag v1.0.0 and its SHA-256</p></li>
 <li class="glass"><p class="k t-caps">CC BY-NC 4.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24745109">The Engineering Specification v1.0.0<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">1,724 pages; its code listings and schemas also under Apache 2.0</p></li>
 <li class="glass"><p class="k t-caps">CC BY 4.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24745118">The paper of the engine<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery</p></li>
 <li class="glass"><p class="k t-caps">CC BY 4.0</p><h2 class="t-work-m"><a href="https://doi.org/10.5281/zenodo.24618111">Alien Hodge Motives<span aria-hidden="true"> ↗</span></a></h2><p class="t-small">113 pages; its Lean companion under Apache 2.0</p></li>
@@ -128,7 +129,7 @@
     <header class="ch-head rv">
       <p class="label t-label" id="ct-l"><span class="no">05</span><span class="lt">Cite</span></p>
     </header>
-    <blockquote class="glass gm-cite rv"><p class="t-body" lang="en">Vincent Liu. Alien Hodge Motives and Grothendieck’s Standard Conjectures: Levelt Splitting, Sign Reversal, and the Hodge-Type Conjecture for Non-CM Hypergeometric Motives. Version 1.0.0, November 2026. Zenodo, doi:10.5281/zenodo.24618111; Hexagon 2611.01265.</p></blockquote>
+    <blockquote class="glass gm-cite rv"><p class="t-body" lang="en">Vincent Liu. GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery. Version 1.0.0, December 2026. Zenodo, doi:10.5281/zenodo.24745118.</p></blockquote>
   </section>
 </main>
 <footer class="foot">
