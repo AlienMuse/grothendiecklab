@@ -4,10 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#02030a">
-<meta name="robots" content="noindex">
+<meta name="robots" content="index,follow">
 <title>Architecture · GAI-MUA Math</title>
 <meta name="description" content="How GAI-MUA Math decides — three rings, nine layers, Topos-MoE, the rising-sea loop and the meta-layer.">
-<link rel="alternate" hreflang="zh-Hans" href="/zh/gai-mua/architecture/">
+<meta name="keywords" content="topos theory, descent, Topos-Native Intelligence, machine reasoning, Grothendieckian Machine">
+<meta name="tdm-reservation" content="1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GAI-MUA", "item": "https://grothendiecklab.com/gai-mua/"}, {"@type": "ListItem", "position": 2, "name": "Architecture \u00b7 GAI-MUA Math", "item": "https://grothendiecklab.com/gai-mua/architecture/"}]}</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://grothendiecklab.com/gai-mua/architecture/">
+<link rel="alternate" hreflang="en" href="https://grothendiecklab.com/gai-mua/architecture/">
+<link rel="alternate" hreflang="zh-Hans" href="https://grothendiecklab.com/zh/gai-mua/architecture/">
+<link rel="alternate" hreflang="x-default" href="https://grothendiecklab.com/gai-mua/architecture/">
+<meta property="og:site_name" content="GAI-MUA · Grothendieck Lab">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Architecture · GAI-MUA Math">
+<meta property="og:description" content="How GAI-MUA Math decides — three rings, nine layers, Topos-MoE, the rising-sea loop and the meta-layer.">
+<meta property="og:url" content="https://grothendiecklab.com/gai-mua/architecture/">
+<meta property="og:image" content="https://grothendiecklab.com/gai-mua/static/img/brand/org-banner.png">
+<meta property="og:locale" content="en_US">
 <link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
@@ -15,19 +29,19 @@
 </head>
 <body class="p-page">
 <a class="skip t-caps" href="#main">Skip to content</a>
-<canvas class="stage" aria-hidden="true" data-word="architecture" data-wordmark="/gai-mua/static/img/wordmark-architecture.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<canvas class="stage" aria-hidden="true" data-word="architecture" data-wordmark="/gai-mua/static/img/wordmark-architecture.png" data-faces="/gai-mua/static/img/cellfaces.webp"></canvas>
 <div class="poster" aria-hidden="true"></div>
-<p class="sample-banner t-caps">Sample for review — not published</p><header class="bar">
-  <a class="mark t-mark" href="/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+<header class="bar">
+  <a class="mark t-mark" href="/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /gai-mua/static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
   <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="Menu" data-close="Close">Menu</button>
   <nav id="site-nav" aria-label="Site">
 <a class="t-nav" href="/gai-mua/">Overview</a>
 <a class="t-nav" href="/gai-mua/architecture/" aria-current="page">Architecture</a>
 <a class="t-nav" href="/gai-mua/replay/">Replay</a>
 <a class="t-nav" href="/gai-mua/open/">Open</a>
-<a class="t-nav" href="https://grothendiecklab.com/">Grothendieck Lab</a>
+<a class="t-nav" href="https://grothendiecklab.com/lab/">Grothendieck Lab · WiseMotif.ai</a>
   </nav>
-  <a class="lang t-nav" href="/zh/gai-mua/architecture/" hreflang="zh-Hans" lang="zh-Hans" title="This page in Chinese" aria-label="中文"><span class="w">中文</span><span class="s" aria-hidden="true">中</span></a>
+  <a class="lang" href="/zh/gai-mua/architecture/" hreflang="zh-Hans" lang="zh-Hans" title="This page in Chinese" aria-label="中文"><span class="w">中文</span><span class="s" aria-hidden="true">中</span></a>
 </header>
 <main id="main">
   <header class="page-head wrap">
@@ -42,9 +56,9 @@
       <p class="label t-label" id="rings-l"><span class="no">01</span><span class="lt">Three rings</span></p>
     </header>
     <ol class="grid3 gm-rings rv">
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">01</span>Trusted</p><h3 class="t-work-m">Decides and signs</h3><p class="t-small">The proof kernel, which judges mathematical truth, and the governance kernel, which owns the status codes, the capabilities and signatures, the content-addressed ledger and replay. It is small, specified completely, and proposes nothing.</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">02</span>Certified</p><h3 class="t-work-m">Produces results with certificates</h3><p class="t-small">The exact finite checkers: sites, sheaves, Čech complexes and descent; finite étale algebras; bounded complexes; certified numerics. Every output carries evidence that an independent checker or the kernel can replay, and the ring cannot promote its own results.</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">03</span>Proposing</p><h3 class="t-work-m">Untrusted by construction</h3><p class="t-small">World authorship, conjectures, counterexample search, lemma invention, the language forge and the model experts. Its outputs are candidates; it holds no signing capability and cannot write a status.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">01</span>Trusted</p><h2 class="t-work-m">Decides and signs</h2><p class="t-small">The proof kernel, which judges mathematical truth, and the governance kernel, which owns the status codes, the capabilities and signatures, the content-addressed ledger and replay. It is small, specified completely, and proposes nothing.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">02</span>Certified</p><h2 class="t-work-m">Produces results with certificates</h2><p class="t-small">The exact finite checkers: sites, sheaves, Čech complexes and descent; finite étale algebras; bounded complexes; certified numerics. Every output carries evidence that an independent checker or the kernel can replay, and the ring cannot promote its own results.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">03</span>Proposing</p><h2 class="t-work-m">Untrusted by construction</h2><p class="t-small">World authorship, conjectures, counterexample search, lemma invention, the language forge and the model experts. Its outputs are candidates; it holds no signing capability and cannot write a status.</p></li>
     </ol>
     <p class="src t-caps rv">Specification §1.3</p>
   </section>
@@ -76,7 +90,7 @@
       <p class="label t-label" id="moe-l"><span class="no">03</span><span class="lt">Topos-MoE in the kernel</span></p>
     </header>
     <div class="arch gm-arch rv">
-      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.png" width="720" height="720" alt="Topos-MoE as seven cells of glass: the coverage condition at the centre; round it the three routed experts with their competence regions, and the three declared but not routed"></figure>
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.webp" width="720" height="720" alt="Topos-MoE as seven cells of glass: the coverage condition at the centre; round it the three routed experts with their competence regions, and the three declared but not routed"></figure>
       <dl class="layers gm-defs">
 <div><dt class="k t-caps">Routing site</dt><dd class="t-body">The finite poset of goal classes, ordered by difficulty: 0, a goal a closer finishes; 1, a goal of a sketch, solved on its own tactic state; 2, a whole statement.</dd></div>
 <div><dt class="k t-caps">Competence region</dt><dd class="t-body">A down-closed set of classes: a subterminal object of the presheaf topos. The kernel admits it, and the expert as its open sub-topos, before the expert is routed.</dd></div>
@@ -111,9 +125,9 @@
       <p class="label t-label" id="meta-l"><span class="no">05</span><span class="lt">The meta-layer</span></p>
     </header>
     <ol class="grid3 gm-rings rv">
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M1</span></p><h3 class="t-work-m">Reflection</h3><p class="t-small">The engine reads its own failures from its recorded calls, groups their messages into templates, finds what separates failure from success, and returns typed meta-obstacles with repair hypotheses. A hypothesis stays a candidate until an intervention confirms it.</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M2</span></p><h3 class="t-work-m">Latent ranking</h3><p class="t-small">A value model over research states ranks the next moves. It orders; it never decides.</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M3</span></p><h3 class="t-work-m">Generated code</h3><p class="t-small">Repairs written as code are confined to an atom language — one function, admitted imports only, no dynamic evaluation, no reflection — and are refused before loading when they leave it.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M1</span></p><h2 class="t-work-m">Reflection</h2><p class="t-small">The engine reads its own failures from its recorded calls, groups their messages into templates, finds what separates failure from success, and returns typed meta-obstacles with repair hypotheses. A hypothesis stays a candidate until an intervention confirms it.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M2</span></p><h2 class="t-work-m">Latent ranking</h2><p class="t-small">A value model over research states ranks the next moves. It orders; it never decides.</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M3</span></p><h2 class="t-work-m">Generated code</h2><p class="t-small">Repairs written as code are confined to an atom language — one function, admitted imports only, no dynamic evaluation, no reflection — and are refused before loading when they leave it.</p></li>
     </ol>
     <p class="src t-caps rv">Specification §80.6, GM-MAT-007 and GM-MAT-008</p>
   </section>
@@ -146,7 +160,7 @@
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · <a href="https://grothendiecklab.com/lab/">Grothendieck Lab · WiseMotif.ai</a> · <a href="/lab/#name">The name</a></p>
   </div>
 </footer>
 </body>

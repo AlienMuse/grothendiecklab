@@ -4,10 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#02030a">
-<meta name="robots" content="noindex">
+<meta name="robots" content="index,follow">
 <title>架构 · GAI-MUA Math</title>
 <meta name="description" content="GAI-MUA Math 如何作出判定——三环、九个层级、Topos-MoE、升海循环与元层。">
-<link rel="alternate" hreflang="en" href="/gai-mua/architecture/">
+<meta name="keywords" content="拓扑斯, 下降, 层, Topos-Native Intelligence, 机器推理">
+<meta name="tdm-reservation" content="1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GAI-MUA", "item": "https://grothendiecklab.com/gai-mua/"}, {"@type": "ListItem", "position": 2, "name": "\u67b6\u6784 \u00b7 GAI-MUA Math", "item": "https://grothendiecklab.com/zh/gai-mua/architecture/"}]}</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://grothendiecklab.com/zh/gai-mua/architecture/">
+<link rel="alternate" hreflang="en" href="https://grothendiecklab.com/gai-mua/architecture/">
+<link rel="alternate" hreflang="zh-Hans" href="https://grothendiecklab.com/zh/gai-mua/architecture/">
+<link rel="alternate" hreflang="x-default" href="https://grothendiecklab.com/gai-mua/architecture/">
+<meta property="og:site_name" content="GAI-MUA · Grothendieck Lab">
+<meta property="og:type" content="article">
+<meta property="og:title" content="架构 · GAI-MUA Math">
+<meta property="og:description" content="GAI-MUA Math 如何作出判定——三环、九个层级、Topos-MoE、升海循环与元层。">
+<meta property="og:url" content="https://grothendiecklab.com/zh/gai-mua/architecture/">
+<meta property="og:image" content="https://grothendiecklab.com/gai-mua/static/img/brand/org-banner.png">
+<meta property="og:locale" content="zh_CN">
 <link rel="icon" href="/gai-mua/static/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="preload" href="/gai-mua/static/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/gai-mua/static/css/site-f38ffa8e3d.css">
@@ -15,19 +29,19 @@
 </head>
 <body class="p-page">
 <a class="skip t-caps" href="#main">跳到正文</a>
-<canvas class="stage" aria-hidden="true" data-word="architecture" data-wordmark="/gai-mua/static/img/wordmark-architecture.png" data-faces="/gai-mua/static/img/cellfaces.png"></canvas>
+<canvas class="stage" aria-hidden="true" data-word="architecture" data-wordmark="/gai-mua/static/img/wordmark-architecture.png" data-faces="/gai-mua/static/img/cellfaces.webp"></canvas>
 <div class="poster" aria-hidden="true"></div>
-<p class="sample-banner t-caps">审阅样张——尚未发布</p><header class="bar">
-  <a class="mark t-mark" href="/zh/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
+<header class="bar">
+  <a class="mark t-mark" href="/zh/gai-mua/"><img class="logo" src="/gai-mua/static/img/logo/mark-60.webp" srcset="/gai-mua/static/img/logo/mark-60.webp 2x, /gai-mua/static/img/logo/mark-90.webp 3x" width="30" height="30" alt="">GAI-MUA Math</a>
   <button class="menu-btn t-nav" type="button" aria-controls="site-nav" aria-expanded="false" data-open="菜单" data-close="关闭">菜单</button>
   <nav id="site-nav" aria-label="主导航">
 <a class="t-nav" href="/zh/gai-mua/">概览</a>
 <a class="t-nav" href="/zh/gai-mua/architecture/" aria-current="page">架构</a>
 <a class="t-nav" href="/zh/gai-mua/replay/">回放</a>
 <a class="t-nav" href="/zh/gai-mua/open/">开放</a>
-<a class="t-nav" href="https://grothendiecklab.com/zh/">Grothendieck Lab</a>
+<a class="t-nav" href="https://grothendiecklab.com/zh/lab/">Grothendieck Lab · WiseMotif.ai</a>
   </nav>
-  <a class="lang t-nav" href="/gai-mua/architecture/" hreflang="en" lang="en" title="本页的英文版" aria-label="English"><span class="w">English</span><span class="s" aria-hidden="true">EN</span></a>
+  <a class="lang" href="/gai-mua/architecture/" hreflang="en" lang="en" title="本页的英文版" aria-label="English"><span class="w">English</span><span class="s" aria-hidden="true">EN</span></a>
 </header>
 <main id="main">
   <header class="page-head wrap">
@@ -42,9 +56,9 @@
       <p class="label t-label" id="rings-l"><span class="no">01</span><span class="lt">三环</span></p>
     </header>
     <ol class="grid3 gm-rings rv">
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">01</span>可信环</p><h3 class="t-work-m">判定与签名</h3><p class="t-small">证明内核判定数学真值；治理内核掌管状态码、能力与签名、内容寻址账本与重放。它规模很小、规格完整，自身不提出任何候选。</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">02</span>认证环</p><h3 class="t-work-m">产出附证书的结果</h3><p class="t-small">精确的有限检查器：景、层、Čech 复形与下降；有限平展代数；有界复形；认证数值计算。每个输出都附有独立检查器或内核能够重放的证据，本环也不能自行提升自身结果的状态。</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">03</span>提议环</p><h3 class="t-work-m">设计上即不可信</h3><p class="t-small">世界构造、猜想、反例搜索、引理发明、语言锻造与模型专家。它的输出都只是候选；它不持有签名能力，也不能写入状态。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">01</span>可信环</p><h2 class="t-work-m">判定与签名</h2><p class="t-small">证明内核判定数学真值；治理内核掌管状态码、能力与签名、内容寻址账本与重放。它规模很小、规格完整，自身不提出任何候选。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">02</span>认证环</p><h2 class="t-work-m">产出附证书的结果</h2><p class="t-small">精确的有限检查器：景、层、Čech 复形与下降；有限平展代数；有界复形；认证数值计算。每个输出都附有独立检查器或内核能够重放的证据，本环也不能自行提升自身结果的状态。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-n">03</span>提议环</p><h2 class="t-work-m">设计上即不可信</h2><p class="t-small">世界构造、猜想、反例搜索、引理发明、语言锻造与模型专家。它的输出都只是候选；它不持有签名能力，也不能写入状态。</p></li>
     </ol>
     <p class="src t-caps rv">规格 §1.3</p>
   </section>
@@ -76,7 +90,7 @@
       <p class="label t-label" id="moe-l"><span class="no">03</span><span class="lt">内核中的 Topos-MoE</span></p>
     </header>
     <div class="arch gm-arch rv">
-      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.png" width="720" height="720" alt="Topos-MoE 的七格玻璃蜂巢：中心是覆盖条件；环绕它的是三位已路由的专家及其能力区域，以及三位已声明、未路由的专家"></figure>
+      <figure class="gm-craft"><img src="/gai-mua/static/img/craft-moe.webp" width="720" height="720" alt="Topos-MoE 的七格玻璃蜂巢：中心是覆盖条件；环绕它的是三位已路由的专家及其能力区域，以及三位已声明、未路由的专家"></figure>
       <dl class="layers gm-defs">
 <div><dt class="k t-caps">路由景</dt><dd class="t-body">目标类别构成的有限偏序集，按难度排序：0 为闭合策略能完成的目标；1 为证明草图中的目标，在其自身的策略状态上求解；2 为整个命题。</dd></div>
 <div><dt class="k t-caps">能力区域</dt><dd class="t-body">类别的一个下闭集，即预层拓扑斯的一个子终对象。内核先准入该区域，并把专家实现为它的开子拓扑斯，之后才路由该专家。</dd></div>
@@ -111,9 +125,9 @@
       <p class="label t-label" id="meta-l"><span class="no">05</span><span class="lt">元层</span></p>
     </header>
     <ol class="grid3 gm-rings rv">
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M1</span></p><h3 class="t-work-m">反思</h3><p class="t-small">引擎从记录下的调用中读取自身的失败，把报错归并为模板，找出区分失败与成功的因素，返回附有修复假设的类型化元障碍。一条假设在被干预实验证实之前，始终只是候选。</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M2</span></p><h3 class="t-work-m">隐空间排序</h3><p class="t-small">定义在研究状态上的价值模型为下一步的动作排序。它只排序，从不判定。</p></li>
-<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M3</span></p><h3 class="t-work-m">生成代码</h3><p class="t-small">以代码形式写成的修复被限定在原子语言之内——只含一个函数、只导入已准入的模块、不做动态求值、不用反射；一旦越出这一语言，在加载之前即被拒绝。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M1</span></p><h2 class="t-work-m">反思</h2><p class="t-small">引擎从记录下的调用中读取自身的失败，把报错归并为模板，找出区分失败与成功的因素，返回附有修复假设的类型化元障碍。一条假设在被干预实验证实之前，始终只是候选。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M2</span></p><h2 class="t-work-m">隐空间排序</h2><p class="t-small">定义在研究状态上的价值模型为下一步的动作排序。它只排序，从不判定。</p></li>
+<li class="glass gm-ring"><p class="k t-caps"><span class="gm-id">M3</span></p><h2 class="t-work-m">生成代码</h2><p class="t-small">以代码形式写成的修复被限定在原子语言之内——只含一个函数、只导入已准入的模块、不做动态求值、不用反射；一旦越出这一语言，在加载之前即被拒绝。</p></li>
     </ol>
     <p class="src t-caps rv">规格 §80.6，GM-MAT-007 与 GM-MAT-008</p>
   </section>
@@ -146,7 +160,7 @@
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p class="t-caps foot-k">GAI-MUA Math 1.0 · Grothendieck Lab · WiseMotif.ai</p>
+    <p class="t-caps foot-k">GAI-MUA Math 1.0 · <a href="https://grothendiecklab.com/zh/lab/">Grothendieck Lab · WiseMotif.ai</a> · <a href="/zh/lab/#name">名称</a></p>
   </div>
 </footer>
 </body>
