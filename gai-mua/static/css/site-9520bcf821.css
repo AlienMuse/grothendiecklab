@@ -163,3 +163,6 @@
 /* code is English in both languages: its own monospace face, never the CJK fallback */
 :lang(zh-Hans) .gm-code, :lang(zh-Hans) .gm-table code, :lang(zh-Hans) .gm-tools code {
   font-family: "Cascadia Mono", "SF Mono", Consolas, "DejaVu Sans Mono", monospace; }
+
+.gm-ffacts.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gm-ffacts.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
